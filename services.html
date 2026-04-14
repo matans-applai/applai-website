@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | ApplAI — AI Strategy Consulting</title>
+  <meta name="description" content="AI consulting services for enterprise teams — executive sessions, strategic roadmaps, process redesign, implementation, coaching, and workshops.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="ApplAI Home">
+        <span class="logo-text">APPL<span class="ai">AI</span></span>
+        <span class="logo-tagline">Real AI. Real Impact</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="https://www.applai-consulting.com/articles-case-studies">Insights</a>
+        <a href="index.html#contact">Contact us</a>
+      </nav>
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="hero-bg">
+      <img src="images/bg/background.jpg.avif" alt="">
+    </div>
+    <div class="container">
+      <h1>Our Services</h1>
+      <p>From first exploration to full-scale implementation — each service meets you where you are.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES — Card Grid Overview -->
+  <section class="services-grid-section">
+    <div class="container">
+      <div class="services-card-grid">
+
+        <div class="service-card reveal" data-service="1">
+          <div class="service-card-number">01</div>
+          <h3>Executive AI Alignment Session</h3>
+          <div class="service-card-meta">Lecture &middot; 2 Hours &middot; Up to 15 Participants</div>
+          <p class="service-card-summary">Build shared AI understanding at the leadership level — what's relevant, realistic, and what it takes to move forward.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="2">
+          <div class="service-card-number">02</div>
+          <h3>AI Strategy &amp; Roadmap Workshop</h3>
+          <div class="service-card-meta">Lecture + Workshop &middot; 6–8 Hours &middot; Up to 15 Participants</div>
+          <p class="service-card-summary">Identify, evaluate, and prioritize AI use cases — leave with a concrete, actionable roadmap.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="3">
+          <div class="service-card-number">03</div>
+          <h3>AI-Powered Process Redesign</h3>
+          <div class="service-card-meta">Lecture + Workshop &middot; 6–8 Hours &middot; Up to 15 Participants</div>
+          <p class="service-card-summary">Map pain points to AI solutions and deliver a future-state process draft ready for implementation.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="4">
+          <div class="service-card-number">04</div>
+          <h3>Flexible AI Consulting</h3>
+          <div class="service-card-meta">Flexible Engagement &middot; ~10–20 Hours</div>
+          <p class="service-card-summary">Dynamic advisory that evolves with your needs — from discovery to a tailored action plan.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="5">
+          <div class="service-card-number">05</div>
+          <h3>End-to-End AI Implementation</h3>
+          <div class="service-card-meta">Customized &middot; Duration Based on Scope</div>
+          <p class="service-card-summary">Full-cycle consulting from alignment through strategy, vendor selection, and deployment.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="6">
+          <div class="service-card-number">06</div>
+          <h3>AI Deployment Squad</h3>
+          <div class="service-card-meta">Embedded Team &middot; Engagement Based on Scope</div>
+          <p class="service-card-summary">A focused team that moves you from strategy and experimentation to real implementation.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="7">
+          <div class="service-card-number">07</div>
+          <h3>Executive AI Coaching</h3>
+          <div class="service-card-meta">1:1 Sessions &middot; 1–1.5 Hours &middot; Ongoing</div>
+          <p class="service-card-summary">Develop a personal AI mindset — integrating AI into decision-making and strategic thinking.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+        <div class="service-card reveal" data-service="8">
+          <div class="service-card-number">08</div>
+          <h3>Applied AI Workshop (3-Day)</h3>
+          <div class="service-card-meta">3-Day Intensive &middot; Up to 20 Participants</div>
+          <p class="service-card-summary">Create a core team of AI ambassadors to spread practical AI tools across the organization.</p>
+          <span class="btn-text">View details <span class="arrow">&rarr;</span></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE DETAILS (expandable) -->
+  <div id="serviceDetails">
+
+    <!-- Detail 1 -->
+    <div class="service-detail" id="detail-1">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>Executive AI Alignment Session</h2>
+          <div class="service-detail-meta">Lecture &middot; 2 Hours &middot; Up to 15 Participants</div>
+          <p class="service-detail-summary">Build shared AI understanding at the leadership level — what's relevant, realistic, and what it takes to move forward.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>C-suite and senior leaders beginning their AI journey or seeking alignment before strategic commitments.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Shared executive understanding of AI relevance</li>
+              <li>Identified barriers and opportunities</li>
+              <li>One actionable next step</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>AI landscape briefing tailored to your industry</li>
+              <li>Real-world examples and case studies</li>
+              <li>Guided discussion on readiness and risks</li>
+              <li>Open Q&A with AI strategy consultants</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 2 -->
+    <div class="service-detail" id="detail-2">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>AI Strategy &amp; Roadmap Workshop</h2>
+          <div class="service-detail-meta">Lecture + Workshop &middot; 6–8 Hours &middot; Up to 15 Participants</div>
+          <p class="service-detail-summary">Identify, evaluate, and prioritize AI use cases — leave with a concrete, actionable roadmap.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>Management teams ready to move from interest to a prioritized AI plan.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Prioritized use-case list with scoring</li>
+              <li>Business case framing for top initiatives</li>
+              <li>Actionable next steps</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Tailored AI landscape lecture</li>
+              <li>Use-case discovery with proprietary methodology</li>
+              <li>Value vs. feasibility analysis</li>
+              <li>Collaborative prioritization session</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 3 -->
+    <div class="service-detail" id="detail-3">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>AI-Powered Process Redesign</h2>
+          <div class="service-detail-meta">Lecture + Workshop &middot; 6–8 Hours &middot; Up to 15 Participants</div>
+          <p class="service-detail-summary">Map pain points to AI solutions and deliver a future-state process draft ready for implementation.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>Operations and transformation leaders looking to reimagine specific workflows with AI.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Current vs. future-state process comparison</li>
+              <li>AI solutions mapped to pain points</li>
+              <li>Implementation-ready process draft</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Tailored lecture on relevant AI capabilities</li>
+              <li>Pain point mapping and analysis</li>
+              <li>AI solution matching</li>
+              <li>Collaborative future-state design</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 4 -->
+    <div class="service-detail" id="detail-4">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>Flexible AI Consulting</h2>
+          <div class="service-detail-meta">Flexible Engagement &middot; ~10–20 Hours</div>
+          <p class="service-detail-summary">Dynamic advisory that evolves with your needs — from discovery to a tailored action plan.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>Organizations needing strategic AI guidance without committing to a fixed program.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>AI readiness assessment</li>
+              <li>Prioritized action plan</li>
+              <li>Clear next steps by maturity level</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Discovery interviews</li>
+              <li>AI maturity assessment</li>
+              <li>Needs analysis and opportunity mapping</li>
+              <li>Tailored recommendations</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 5 -->
+    <div class="service-detail" id="detail-5">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>End-to-End AI Implementation</h2>
+          <div class="service-detail-meta">Customized &middot; Duration Based on Scope</div>
+          <p class="service-detail-summary">Full-cycle consulting from alignment through strategy, vendor selection, and deployment — for organizations starting from scratch.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>Enterprise organizations that need strategic guidance and implementation support from day one.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Complete AI strategy and roadmap</li>
+              <li>Vendor evaluation documentation</li>
+              <li>Deployed solution(s) with KPIs</li>
+              <li>Internal capability transfer</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Executive alignment session</li>
+              <li>Opportunity mapping and prioritization</li>
+              <li>Process design and solution definition</li>
+              <li>Vendor evaluation and selection</li>
+              <li>Implementation with continuous guidance</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 6 — AI Deployment Squad -->
+    <div class="service-detail" id="detail-6">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>AI Deployment Squad</h2>
+          <div class="service-detail-meta">Embedded Team &middot; Engagement Based on Scope</div>
+          <p class="service-detail-summary">A focused AI team that moves you from strategy and experimentation to practical implementation across real business workflows.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>Organizations that already see clear AI opportunities but need a dedicated team to design, test, and implement them faster.</p>
+            <h4>When to Choose This</h4>
+            <p>When you need execution capacity — not just strategic advice. Ideal for teams ready to move from workshops, ideas, or pilot discussions into real deployment.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Prioritized implementation roadmap</li>
+              <li>Working pilots or production-ready workflows</li>
+              <li>Tool and vendor recommendations</li>
+              <li>Process redesign for AI-enabled work</li>
+              <li>Internal handoff and capability transfer</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Opportunity scoping and prioritization</li>
+              <li>Workflow design and use-case definition</li>
+              <li>Tool evaluation and setup guidance</li>
+              <li>Hands-on implementation support</li>
+              <li>Iteration with business stakeholders</li>
+              <li>Practical rollout support</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Talk to Us About Your AI Squad</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 7 -->
+    <div class="service-detail" id="detail-7">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>Executive AI Coaching</h2>
+          <div class="service-detail-meta">1:1 Sessions &middot; 1–1.5 Hours &middot; Ongoing Series</div>
+          <p class="service-detail-summary">Develop a personal AI mindset — integrating AI into decision-making, management, and strategic thinking.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>CTOs, CIOs, COOs, and senior leaders who want to lead AI initiatives with confidence.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Personal AI toolkit and workflow</li>
+              <li>Strategic AI thinking frameworks</li>
+              <li>Ability to champion AI across the org</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Personal AI workflow integration</li>
+              <li>Tool exploration for the executive's role</li>
+              <li>Decision-making frameworks</li>
+              <li>Ongoing accountability and tracking</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+    <!-- Detail 8 -->
+    <div class="service-detail" id="detail-8">
+      <div class="service-detail-inner">
+        <div class="service-detail-header">
+          <h2>Applied AI Workshop (3-Day Program)</h2>
+          <div class="service-detail-meta">3-Day Intensive &middot; Up to 20 Participants</div>
+          <p class="service-detail-summary">Create a core team of AI ambassadors to spread practical AI tools and knowledge across the organization.</p>
+        </div>
+        <div class="service-detail-columns">
+          <div class="service-detail-col">
+            <h4>Best For</h4>
+            <p>HR/L&amp;D leaders and organizations building internal AI enablement capacity.</p>
+            <h4>Typical Outputs</h4>
+            <ul>
+              <li>Trained internal AI ambassador cohort</li>
+              <li>Real use cases from org processes</li>
+              <li>Community framework and playbook</li>
+            </ul>
+          </div>
+          <div class="service-detail-col">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Day 1: Foundations and tool orientation</li>
+              <li>Day 2: Hands-on practice on real workflows</li>
+              <li>Day 3: Community building and use-case identification</li>
+            </ul>
+            <div class="service-detail-cta">
+              <a href="index.html#contact" class="btn btn-outline">Inquire</a>
+            </div>
+          </div>
+        </div>
+        <button class="service-detail-close">&larr; Back to all services</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Not sure which service fits?</h2>
+      <p>Tell us your goals — we'll recommend the right starting point.</p>
+      <a href="index.html#contact" class="btn btn-primary">Let's Talk</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">APPL<span class="ai">AI</span></span>
+          <span class="logo-tagline">Real AI. Real Impact.</span>
+          <p>Strategic AI consulting for enterprise leaders.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="https://www.applai-consulting.com/articles-case-studies">Insights</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@applai-consulting.com">info@applai-consulting.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 ApplAI Consulting. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    /* Mobile menu */
+    const t = document.getElementById('mobileToggle');
+    const n = document.getElementById('mainNav');
+    if (t) t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+
+    /* Scroll reveal */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* Service card expand/collapse */
+    const cards = document.querySelectorAll('.service-card');
+    const details = document.querySelectorAll('.service-detail');
+    const gridSection = document.querySelector('.services-grid-section');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        const id = card.getAttribute('data-service');
+        const detail = document.getElementById('detail-' + id);
+
+        /* Close all first */
+        details.forEach(d => d.classList.remove('active'));
+
+        /* Open selected */
+        detail.classList.add('active');
+
+        /* Scroll to it */
+        setTimeout(() => {
+          detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 50);
+      });
+    });
+
+    /* Close buttons */
+    document.querySelectorAll('.service-detail-close').forEach(btn => {
+      btn.addEventListener('click', () => {
+        details.forEach(d => d.classList.remove('active'));
+        gridSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>
