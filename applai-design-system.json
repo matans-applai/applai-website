@@ -1,0 +1,223 @@
+{
+  "project": "ApplAI Consulting Website",
+  "version": "v8",
+
+  "colors": {
+    "primary": "rgba(58, 67, 198, 1)",
+    "primaryRgb": "58, 67, 198",
+    "cta": "#56C2E6",
+    "ctaHover": "#42afd4",
+    "accent": "#C73D99",
+    "dark": "#0C0E2A",
+    "text": "#2b2b3a",
+    "textLight": "#4a4a5e",
+    "textMuted": "#8c8ca0",
+    "bg": "#ffffff",
+    "bgSoft": "#f7f8fc",
+    "border": "#e2e4ef",
+    "white": "#ffffff"
+  },
+
+  "typography": {
+    "fonts": {
+      "heading": "'Nunito Sans', sans-serif",
+      "body": "'Assistant', sans-serif"
+    },
+    "baseFontSize": "17px",
+    "lineHeightBody": 1.65,
+    "lineHeightParagraph": 1.7,
+    "sizes": {
+      "h1Hero": "56px",
+      "h1Page": "2.8rem",
+      "h2": "2.2rem",
+      "h2Mobile": "1.7rem",
+      "h3": "1.2rem",
+      "body": "1rem",
+      "small": "0.82rem",
+      "sectionSubtitle": "1.05rem",
+      "heroSubLarge": "1.65rem"
+    },
+    "weights": {
+      "regular": 400,
+      "semibold": 600,
+      "bold": 700
+    },
+    "headingColor": "var(--color-primary)",
+    "headingFontWeight": 700,
+    "headingLineHeight": 1.2
+  },
+
+  "spacing": {
+    "containerMaxWidth": "1100px",
+    "containerPadding": "32px",
+    "sectionPadding": "64px 0",
+    "headerHeight": "90px",
+    "headerHeightMobile": "64px"
+  },
+
+  "layout": {
+    "borderRadius": "0",
+    "transition": "0.25s ease"
+  },
+
+  "buttons": {
+    "primary": {
+      "background": "#56C2E6",
+      "color": "#ffffff",
+      "padding": "15px 44px",
+      "fontSize": "1rem",
+      "fontWeight": 600,
+      "borderRadius": "0",
+      "hoverBackground": "#42afd4",
+      "hoverTransform": "translateY(-1px)",
+      "hoverBoxShadow": "0 4px 16px rgba(86,194,230,0.3)"
+    },
+    "secondary": {
+      "background": "transparent",
+      "color": "#ffffff",
+      "border": "1.5px solid rgba(255,255,255,0.45)",
+      "padding": "15px 44px",
+      "borderRadius": "0",
+      "hoverBorder": "1.5px solid #ffffff",
+      "hoverBackground": "rgba(255,255,255,0.08)"
+    }
+  },
+
+  "header": {
+    "height": "90px",
+    "background": "#ffffff",
+    "borderBottom": "1px solid #e2e4ef",
+    "logoHeight": "87px",
+    "footerLogoHeight": "44px",
+    "navFontSize": "0.88rem",
+    "navFontWeight": 600,
+    "langSwitchFontSize": "0.82rem",
+    "langSwitchFontWeight": 600,
+    "langSwitchColor": "var(--color-primary)"
+  },
+
+  "hero": {
+    "type": "page-header",
+    "minHeight": "380px",
+    "background": "linear-gradient(135deg, #0C0E2A 0%, #1a1f5e 60%, rgba(58,67,198,0.85) 100%)",
+    "backgroundImageOverlay": true,
+    "h1Color": "#ffffff",
+    "subColor": "rgba(255,255,255,0.82)",
+    "subLargeColor": "#56C2E6",
+    "statsStyle": "stacked",
+    "statsNumberColor": "#56C2E6",
+    "statsNumberSize": "4.2rem",
+    "statsLabelSize": "1rem",
+    "statsLabelColor": "rgba(255,255,255,0.85)",
+    "statsSeparatorColor": "rgba(255,255,255,0.18)"
+  },
+
+  "sections": {
+    "alternatingBackground": ["#ffffff", "#f7f8fc"],
+    "padding": "64px 0",
+    "h2MarginBottom": "16px",
+    "subtitleMarginBottom": "32px"
+  },
+
+  "cards": {
+    "highlightCard": {
+      "background": "#ffffff",
+      "borderTop": "4px solid var(--color-cta)",
+      "boxShadow": "0 2px 16px rgba(0,0,0,0.05)",
+      "hoverBoxShadow": "0 8px 32px rgba(58,67,198,0.10)",
+      "hoverTransform": "translateY(-4px)",
+      "numberColor": "var(--color-primary)",
+      "numberOpacity": 0.45,
+      "numberOpacityHover": 0.7,
+      "numberFontSize": "2.8rem"
+    },
+    "outcomeItem": {
+      "borderTop": "2px solid var(--color-border)",
+      "numberColor": "var(--color-primary)",
+      "numberOpacity": 0.2
+    }
+  },
+
+  "stepper": {
+    "type": "vertical",
+    "lineColor": "var(--color-border)",
+    "lineWidth": "2px",
+    "circleSize": "56px",
+    "circleBackground": "var(--color-primary)",
+    "circleColor": "#ffffff",
+    "circleFontWeight": 700,
+    "paddingLeft": "40px",
+    "stepPaddingLeft": "36px",
+    "stepPaddingBottom": "40px"
+  },
+
+  "faq": {
+    "borderBottom": "1px solid var(--color-border)",
+    "openBorderLeft": "3px solid var(--color-cta)",
+    "openPaddingLeft": "20px",
+    "questionFontWeight": 600,
+    "chevronColor": "var(--color-text-muted)"
+  },
+
+  "ctaBanner": {
+    "background": "linear-gradient(135deg, #0C0E2A 0%, #1a1f5e 100%)",
+    "padding": "52px 0",
+    "textColor": "#ffffff",
+    "subtextColor": "rgba(255,255,255,0.75)"
+  },
+
+  "logoCarousel": {
+    "animationDuration": "30s",
+    "imageHeight": "32px",
+    "imageHeightTablet": "28px",
+    "imageHeightMobile": "24px",
+    "grayscale": "100%",
+    "opacity": 0.45,
+    "gap": "48px",
+    "maskImage": "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)"
+  },
+
+  "form": {
+    "inputBorder": "1.5px solid #e2e4ef",
+    "inputBorderRadius": "0",
+    "inputPadding": "11px 14px",
+    "inputFontSize": "0.95rem",
+    "inputFocusBorder": "#56C2E6",
+    "inputFocusShadow": "0 0 0 3px rgba(86,194,230,0.1)",
+    "formBackground": "#ffffff",
+    "formBorderTop": "4px solid #56C2E6",
+    "formBoxShadow": "0 4px 24px rgba(0,0,0,0.04)",
+    "formPadding": "40px 36px",
+    "formMaxWidth": "560px"
+  },
+
+  "formSuccess": {
+    "iconGradient": "linear-gradient(135deg, #56C2E6, rgba(58,67,198,1))",
+    "iconSize": "64px",
+    "animation": "fadeIn + scale"
+  },
+
+  "scrollReveal": {
+    "initialOpacity": 0,
+    "initialTransform": "translateY(28px)",
+    "transitionDuration": "0.7s",
+    "transitionEasing": "ease"
+  },
+
+  "rtl": {
+    "supported": true,
+    "lang": "he",
+    "dir": "rtl",
+    "fontBody": "'Assistant', sans-serif",
+    "headerDirection": "ltr",
+    "logoCarouselDirection": "ltr"
+  },
+
+  "breakpoints": {
+    "large": "1024px",
+    "medium": "768px",
+    "small": "480px"
+  },
+
+  "googleFonts": "https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&display=swap"
+}
