@@ -16,7 +16,7 @@
   <section class="page-header">
     <div class="hero-bg"><img src="../images/bg/background.jpg.avif" alt=""></div>
     <div class="container">
-      <h1>Executive Workshop</h1>
+      <h1>Executive AI Agents Workshop</h1>
       <p class="page-header-sub page-header-sub--large">Skill-Up Your Management AI Skills</p>
       <p class="page-header-sub">A three-hour hands-on workshop on AI Agents and Skills, designed for executives and management teams.</p>
       <div class="hero-ctas"><a href="#contact" class="btn btn-primary">Request a Session</a><a href="#process" class="btn btn-secondary">Workshop Overview</a></div>
@@ -66,7 +66,7 @@
           <div class="highlight-card-body">
             <div class="highlight-card-num">03</div>
             <h3>Pre-Meeting Brief</h3>
-            <p>Create a print-ready branded brief, including web research and internal data.</p>
+            <p>Create a branded brief, including web research and internal data.</p>
           </div>
         </div>
       </div>
@@ -240,7 +240,10 @@
     <div class="container">
       <h2>Interested? Let's Talk</h2>
       <p>Leave your details and we'll get back to you with detailed information and a short intro call.</p>
-      <form class="service-contact-form" action="#" method="POST">
+      <form class="service-contact-form" action="https://formspree.io/f/xgorvgrn" method="POST">
+        <input type="hidden" name="_subject" id="formSubject" value="New Lead — Executive AI Agents Workshop">
+        <input type="hidden" name="_replyto" id="formReplyTo">
+        <input type="hidden" name="_next" value="https://website-applai.onrender.com/pages/service-agents-skills.html#contact">
         <div class="form-row">
           <div class="form-group"><label for="fullName">Full Name <span style="color: var(--color-cta);">*</span></label><input type="text" id="fullName" name="fullName" required placeholder="Your name"></div>
           <div class="form-group"><label for="jobTitle">Job Title <span style="color: var(--color-cta);">*</span></label><input type="text" id="jobTitle" name="jobTitle" required placeholder="Your role"></div>
@@ -264,6 +267,13 @@
         <div class="form-group"><label for="message">Additional Details</label><textarea id="message" name="message" placeholder="Anything else you'd like us to know..."></textarea></div>
         <button type="submit" class="btn btn-primary">Submit</button>
       </form>
+      <script>
+      document.querySelector('.service-contact-form').addEventListener('submit', function() {
+        var company = this.querySelector('[name="company"]').value || 'Not specified';
+        this.querySelector('#formSubject').value = 'New Lead — Executive AI Agents Workshop | ' + company;
+        this.querySelector('#formReplyTo').value = this.querySelector('[name="email"]').value;
+      });
+      </script>
     </div>
   </section>
 

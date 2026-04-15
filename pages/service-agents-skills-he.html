@@ -66,7 +66,7 @@
           <div class="highlight-card-body">
             <div class="highlight-card-num">03</div>
             <h3>תקציר מנהלים לקראת פגישה</h3>
-            <p>יצירת תקציר מנהלים ממותג מוכן להדפסה, כולל מחקר אינטרנטי ונתונים פנימיים.</p>
+            <p>יצירת תקציר מנהלים ממותג, כולל מחקר אינטרנטי ונתונים פנימיים.</p>
           </div>
         </div>
       </div>
@@ -78,7 +78,7 @@
   <section class="outcomes-section" style="background: var(--color-bg);">
     <div class="container">
       <h2 class="reveal">תוצרים</h2>
-      <p class="section-subtitle reveal">אם מה תצאו מהסדנה</p>
+      <p class="section-subtitle reveal">עם מה תצאו מהסדנה</p>
       <div class="outcomes-grid">
         <div class="outcome-item reveal">
           <div class="outcome-num">01</div>
@@ -117,7 +117,7 @@
   <section class="audience-section" style="background: var(--color-bg-soft);">
     <div class="container">
       <h2 class="reveal">למי הסדנה מיועדת</h2>
-      <p class="audience-text reveal">הסדנה פותחה עבור מנהלים בכירים וצוותי הנהלה בארגונים, המעוניינים להבין מה AI יכול לעשות עבורם בפועל - לא באמצעות הרצאה, אלא באמצעות עשייה. אין צורך ברקע טכנולוגי. נדרשים ידע עסקי וסקרנות.</p>
+      <p class="audience-text reveal">הסדנה פותחה על ידי מנהלים בכירים עבור מנהלים בכירים וצוותי הנהלה, המעוניינים להבין מה AI יכול לעשות עבורם בפועל - לא באמצעות הרצאה, אלא באמצעות עשייה. אין צורך ברקע טכנולוגי. נדרשים ידע עסקי וסקרנות.</p>
     </div>
   </section>
 
@@ -207,7 +207,7 @@
             <span>באיזו פלטפורמה עובדים?</span>
             <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="faq-answer"><p>הסדנה מתקיימת על Claude כפלטפורמה מרכזית, אך העקרונות זהים ב-ChatGPT. Skills הוא תקן פתוח שפועל בשתי הפלטפורמות המובילות.</p></div>
+          <div class="faq-answer"><p>הסדנה מתקיימת ב-Claude כפלטפורמה מרכזית, אך העקרונות זהים גם ב-ChatGPT. תקן ה-Skills הוא תקן פתוח שפועל בשתי הפלטפורמות המובילות.</p></div>
         </div>
         <div class="faq-item reveal">
           <button class="faq-question" aria-expanded="false">
@@ -238,7 +238,10 @@
     <div class="container">
       <h2>מעוניינים? בואו נדבר</h2>
       <p>השאירו פרטים ונחזור אליכם עם מידע מפורט ושיחת היכרות קצרה.</p>
-      <form class="service-contact-form" action="#" method="POST">
+      <form class="service-contact-form" action="https://formspree.io/f/xgorvgrn" method="POST">
+        <input type="hidden" name="_subject" id="formSubject" value="ליד חדש — סדנת סוכני AI להנהלות">
+        <input type="hidden" name="_replyto" id="formReplyTo">
+        <input type="hidden" name="_next" value="https://website-applai.onrender.com/pages/service-agents-skills-he.html#contact">
         <div class="form-row">
           <div class="form-group"><label for="fullName">שם מלא <span style="color: var(--color-cta);">*</span></label><input type="text" id="fullName" name="fullName" required placeholder="השם שלכם"></div>
           <div class="form-group"><label for="jobTitle">תפקיד <span style="color: var(--color-cta);">*</span></label><input type="text" id="jobTitle" name="jobTitle" required placeholder="התפקיד שלכם"></div>
@@ -262,6 +265,13 @@
         <div class="form-group"><label for="message">פרטים נוספים</label><textarea id="message" name="message" placeholder="משהו נוסף שתרצו לשתף..."></textarea></div>
         <button type="submit" class="btn btn-primary">שליחה</button>
       </form>
+      <script>
+      document.querySelector('.service-contact-form').addEventListener('submit', function() {
+        var company = this.querySelector('[name="company"]').value || 'לא צוין';
+        this.querySelector('#formSubject').value = 'ליד חדש — סדנת סוכני AI להנהלות | ' + company;
+        this.querySelector('#formReplyTo').value = this.querySelector('[name="email"]').value;
+      });
+      </script>
     </div>
   </section>
 
