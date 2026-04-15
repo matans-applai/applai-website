@@ -240,10 +240,7 @@
     <div class="container">
       <h2>Interested? Let's Talk</h2>
       <p>Leave your details and we'll get back to you with detailed information and a short intro call.</p>
-      <form class="service-contact-form" action="https://formspree.io/f/xgorvgrn" method="POST">
-        <input type="hidden" name="_subject" id="formSubject" value="New Lead — Executive AI Agents Workshop">
-        <input type="hidden" name="_replyto" id="formReplyTo">
-        <input type="hidden" name="_next" value="https://website-applai.onrender.com/pages/service-agents-skills.html#contact">
+      <form class="service-contact-form" id="contactForm">
         <div class="form-row">
           <div class="form-group"><label for="fullName">Full Name <span style="color: var(--color-cta);">*</span></label><input type="text" id="fullName" name="fullName" required placeholder="Your name"></div>
           <div class="form-group"><label for="jobTitle">Job Title <span style="color: var(--color-cta);">*</span></label><input type="text" id="jobTitle" name="jobTitle" required placeholder="Your role"></div>
@@ -268,10 +265,39 @@
         <button type="submit" class="btn btn-primary">Submit</button>
       </form>
       <script>
-      document.querySelector('.service-contact-form').addEventListener('submit', function() {
-        var company = this.querySelector('[name="company"]').value || 'Not specified';
-        this.querySelector('#formSubject').value = 'New Lead — Executive AI Agents Workshop | ' + company;
-        this.querySelector('#formReplyTo').value = this.querySelector('[name="email"]').value;
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var form = this;
+        var btn = form.querySelector('button[type="submit"]');
+        var origText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        var data = new FormData(form);
+        var company = data.get('company') || 'Not specified';
+        data.append('_subject', 'New Lead — Executive AI Agents Workshop | ' + company);
+        data.append('_replyto', data.get('email'));
+
+        fetch('https://formspree.io/f/xgorvgrn', {
+          method: 'POST', body: data, headers: { 'Accept': 'application/json' }
+        }).then(function(r) {
+          if (r.ok) {
+            form.outerHTML =
+              '<div class="form-success">' +
+                '<div class="form-success-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
+                '<h3>Your details have been received</h3>' +
+                '<p>Thank you for reaching out. We\'ll get back to you <strong>within one business day</strong> with detailed information and to schedule a short intro call.</p>' +
+              '</div>';
+          } else {
+            btn.textContent = origText;
+            btn.disabled = false;
+            alert('Something went wrong. Please try again.');
+          }
+        }).catch(function() {
+          btn.textContent = origText;
+          btn.disabled = false;
+          alert('Something went wrong. Please try again.');
+        });
       });
       </script>
     </div>

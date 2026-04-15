@@ -238,10 +238,7 @@
     <div class="container">
       <h2>מעוניינים? בואו נדבר</h2>
       <p>השאירו פרטים ונחזור אליכם עם מידע מפורט ושיחת היכרות קצרה.</p>
-      <form class="service-contact-form" action="https://formspree.io/f/xgorvgrn" method="POST">
-        <input type="hidden" name="_subject" id="formSubject" value="ליד חדש — סדנת סוכני AI להנהלות">
-        <input type="hidden" name="_replyto" id="formReplyTo">
-        <input type="hidden" name="_next" value="https://website-applai.onrender.com/pages/service-agents-skills-he.html#contact">
+      <form class="service-contact-form" id="contactForm">
         <div class="form-row">
           <div class="form-group"><label for="fullName">שם מלא <span style="color: var(--color-cta);">*</span></label><input type="text" id="fullName" name="fullName" required placeholder="השם שלכם"></div>
           <div class="form-group"><label for="jobTitle">תפקיד <span style="color: var(--color-cta);">*</span></label><input type="text" id="jobTitle" name="jobTitle" required placeholder="התפקיד שלכם"></div>
@@ -266,10 +263,39 @@
         <button type="submit" class="btn btn-primary">שליחה</button>
       </form>
       <script>
-      document.querySelector('.service-contact-form').addEventListener('submit', function() {
-        var company = this.querySelector('[name="company"]').value || 'לא צוין';
-        this.querySelector('#formSubject').value = 'ליד חדש — סדנת סוכני AI להנהלות | ' + company;
-        this.querySelector('#formReplyTo').value = this.querySelector('[name="email"]').value;
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var form = this;
+        var btn = form.querySelector('button[type="submit"]');
+        var origText = btn.textContent;
+        btn.textContent = 'שולח...';
+        btn.disabled = true;
+
+        var data = new FormData(form);
+        var company = data.get('company') || 'לא צוין';
+        data.append('_subject', 'ליד חדש — סדנת סוכני AI להנהלות | ' + company);
+        data.append('_replyto', data.get('email'));
+
+        fetch('https://formspree.io/f/xgorvgrn', {
+          method: 'POST', body: data, headers: { 'Accept': 'application/json' }
+        }).then(function(r) {
+          if (r.ok) {
+            form.outerHTML =
+              '<div class="form-success">' +
+                '<div class="form-success-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
+                '<h3>הפרטים התקבלו בהצלחה</h3>' +
+                '<p>תודה על הפנייה. נחזור אליכם <strong>תוך יום עסקים אחד</strong> עם מידע מפורט ותיאום שיחת היכרות קצרה.</p>' +
+              '</div>';
+          } else {
+            btn.textContent = origText;
+            btn.disabled = false;
+            alert('אירעה שגיאה בשליחה. אנא נסו שנית.');
+          }
+        }).catch(function() {
+          btn.textContent = origText;
+          btn.disabled = false;
+          alert('אירעה שגיאה בשליחה. אנא נסו שנית.');
+        });
       });
       </script>
     </div>
