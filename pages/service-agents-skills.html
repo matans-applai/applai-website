@@ -274,11 +274,8 @@
         btn.disabled = true;
 
         var data = new FormData(form);
-        var company = data.get('company') || 'Not specified';
-        data.append('_subject', 'New Lead — Executive AI Agents Workshop | ' + company);
-        data.append('_replyto', data.get('email'));
 
-        fetch('https://formspree.io/f/xgorvgrn', {
+        fetch('https://hook.eu1.make.com/rm7gevet2hesc69mp5f4qxmq3bsp1rjx', {
           method: 'POST', body: data, headers: { 'Accept': 'application/json' }
         }).then(function(r) {
           if (r.ok) {
@@ -286,7 +283,7 @@
               '<div class="form-success">' +
                 '<div class="form-success-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
                 '<h3>Your details have been received</h3>' +
-                '<p>Thank you for reaching out. We\'ll get back to you <strong>within one business day</strong> with detailed information and to schedule a short intro call.</p>' +
+                '<p>Thank you for reaching out. We\'ll get back to you shortly with detailed information and to schedule a short intro call.</p>' +
               '</div>';
           } else {
             btn.textContent = origText;

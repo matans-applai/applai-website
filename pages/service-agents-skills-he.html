@@ -272,11 +272,8 @@
         btn.disabled = true;
 
         var data = new FormData(form);
-        var company = data.get('company') || 'לא צוין';
-        data.append('_subject', 'ליד חדש — סדנת סוכני AI להנהלות | ' + company);
-        data.append('_replyto', data.get('email'));
 
-        fetch('https://formspree.io/f/xgorvgrn', {
+        fetch('https://hook.eu1.make.com/rm7gevet2hesc69mp5f4qxmq3bsp1rjx', {
           method: 'POST', body: data, headers: { 'Accept': 'application/json' }
         }).then(function(r) {
           if (r.ok) {
@@ -284,7 +281,7 @@
               '<div class="form-success">' +
                 '<div class="form-success-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
                 '<h3>הפרטים התקבלו בהצלחה</h3>' +
-                '<p>תודה על הפנייה. נחזור אליכם <strong>תוך יום עסקים אחד</strong> עם מידע מפורט ותיאום שיחת היכרות קצרה.</p>' +
+                '<p>תודה על הפנייה. נחזור אליכם בהקדם עם מידע מפורט ותיאום שיחת היכרות קצרה.</p>' +
               '</div>';
           } else {
             btn.textContent = origText;
