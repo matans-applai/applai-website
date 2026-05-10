@@ -82,7 +82,7 @@
     "name": "Enterprise AI Services",
     "itemListElement": [
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Strategic AI Consulting", "url": "https://www.applai-consulting.com/en/services/strategic-consulting.html" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Leaders Program",   "url": "https://www.applai-consulting.com/en/services/champions-program.html" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Runners Program",   "url": "https://www.applai-consulting.com/en/services/champions-program.html" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Deployment Squad",    "url": "https://www.applai-consulting.com/en/services/deployment-squad.html" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Workshops & Training",   "url": "https://www.applai-consulting.com/en/services/workshops-training.html" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Evaluation & Tool Selection", "url": "https://www.applai-consulting.com/en/services/evaluation-selection.html" } },
@@ -108,6 +108,8 @@
       "acceptedAnswer": { "@type": "Answer", "text": "Both. We support strategy, governance, training, deployment, and independent evaluation of platforms, models, and vendors when buying decisions are on the table." } },
     { "@type": "Question", "name": "How long does a typical engagement take?",
       "acceptedAnswer": { "@type": "Answer", "text": "It depends on scope. Workshops can be a single session, strategic engagements are often several weeks, and deployment sprints are designed to move quickly toward a working result." } },
+    { "@type": "Question", "name": "Who in the company do you typically work with?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Most engagements involve a mix of C-level sponsors, department heads, and operational teams. The exact composition depends on the goal: strategy work starts with the executive layer, while deployment sprints include the people who will actually use the system." } },
     { "@type": "Question", "name": "Can you deliver in both English and Hebrew?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. We regularly work in both English and Hebrew, including bilingual management teams and organizations that need materials and facilitation across both languages." } }
   ]
@@ -128,7 +130,7 @@
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
-    <div class="header-actions">
+    <div class="header-actions" style="display:none;">
       <a href="../he/index.html" class="lang-switch" aria-label="Switch to Hebrew">
         <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
         HE
@@ -213,34 +215,34 @@
       <div class="services-grid services-story-grid">
         <div class="service-card reveal">
           <div class="num">01</div>
-          <h3>Strategic Consulting</h3>
-          <p>AI vision, readiness assessment, governance and budgeting - a roadmap your board and IT both sign off on.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="num">02</div>
-          <h3>AI Leaders Program</h3>
-          <p>Hands-on bootcamp plus an internal AI community built to sustain momentum after we leave.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="num">03</div>
-          <h3>AI Deployment Squad</h3>
-          <p>An embedded technical team that helps your business unit ship a working AI agent - typically within four weeks.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="num">04</div>
           <h3>Workshops &amp; Training</h3>
           <p>Executive briefings and hands-on sessions tailored to what each department actually does.</p>
         </div>
         <div class="service-card reveal">
-          <div class="num">05</div>
-          <h3>Evaluation &amp; Tool Selection</h3>
-          <p>Vendor and platform assessment grounded in business impact - so you buy what you actually need.</p>
+          <div class="num">02</div>
+          <h3>AI Deployment Squad</h3>
+          <p>An embedded technical team that helps your business unit ship a working AI agent - typically within four weeks.</p>
         </div>
         <a href="services/agents-skills.html" class="service-card reveal">
-          <div class="num">06</div>
+          <div class="num">03</div>
           <h3>Executive AI Agents Workshop</h3>
           <p>A three-hour hands-on workshop where leaders build real AI agents for their own management work.</p>
         </a>
+        <div class="service-card reveal">
+          <div class="num">04</div>
+          <h3>Evaluation &amp; Tool Selection</h3>
+          <p>Vendor and platform assessment grounded in business impact - so you buy what you actually need.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="num">05</div>
+          <h3>AI Runners Program</h3>
+          <p>Hands-on bootcamp plus an internal AI community built to sustain momentum.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="num">06</div>
+          <h3>Strategic Consulting</h3>
+          <p>AI vision, readiness assessment, governance and budgeting - a roadmap your board and IT both sign off on.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -250,7 +252,7 @@
     <div class="container why-story">
       <div class="why-intro reveal-left">
         <span class="eyebrow">Why ApplAI</span>
-        <h2 class="section-title">We move AI projects from strategy to working systems.</h2>
+        <h2 class="section-title">We accelerate AI adoption and its impact in your company.</h2>
         <div class="cta-prompt reveal-zoom">
           <a href="#contact">Let's talk</a>
         </div>
@@ -286,7 +288,7 @@
             </div>
             <div class="highlight-card-num">03</div>
             <h3>Real AI. Real Impact.</h3>
-            <p>We understand the technology and know what works so you don't have to.</p>
+            <p>We understand the technology and know what works at enterprise scale.</p>
           </div>
         </article>
       </div>
@@ -372,6 +374,10 @@
           <div class="faq-a"><div class="faq-a-inner">It depends on scope. Workshops can be a single session, strategic engagements are often several weeks, and deployment sprints are designed to move quickly toward a working result.</div></div>
         </div>
         <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Who in the company do you typically work with?</button>
+          <div class="faq-a"><div class="faq-a-inner">Most engagements involve a mix of C-level sponsors, department heads, and operational teams. The exact composition depends on the goal: strategy work starts with the executive layer, while deployment sprints include the people who will actually use the system.</div></div>
+        </div>
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Can you deliver in both English and Hebrew?</button>
           <div class="faq-a"><div class="faq-a-inner">Yes. We regularly work in both English and Hebrew, including bilingual management teams and organizations that need materials and facilitation across both languages.</div></div>
         </div>
@@ -442,12 +448,12 @@
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li>Strategic Consulting</li>
-          <li>AI Leaders Program</li>
-          <li>Deployment Squad</li>
           <li>Workshops &amp; Training</li>
-          <li>Evaluation &amp; Tool Selection</li>
+          <li>Deployment Squad</li>
           <li><a href="services/agents-skills.html">AI Agents Workshop</a></li>
+          <li>Evaluation &amp; Tool Selection</li>
+          <li>AI Runners Program</li>
+          <li>Strategic Consulting</li>
         </ul>
       </div>
       <div class="footer-col">
@@ -455,7 +461,7 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a href="../he/index.html">HE</a></li>
+          <!--<li><a href="../he/index.html">HE</a></li>-->
         </ul>
       </div>
       <div class="footer-col">
