@@ -137,6 +137,13 @@ p  { color: var(--color-text-light); line-height: 1.72; font-size: var(--fz-md);
   color: var(--color-text-light);
   font-size: var(--fz-lg);
 }
+.section-sub {
+  font-size: var(--fz-lg);
+  color: var(--color-text-light);
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+.required { color: #e53e3e; font-weight: 700; }
 .founders-subtitle { white-space: nowrap; max-width: none; }
 
 /* ---------- 5. Buttons ---------- */
@@ -270,14 +277,32 @@ main { padding-top: var(--header-h); }
   width: max-content;
   will-change: transform;
 }
-.logo-track img { height: 38px; width: auto; opacity: 0.78; filter: grayscale(100%); transition: all var(--transition); }
+.logo-track img { height: 38px; width: auto; max-height: 42px; max-width: 140px; object-fit: contain; opacity: 0.78; filter: grayscale(100%); transition: all var(--transition); }
 .logo-track img:hover { opacity: 1; filter: grayscale(0%); }
+/* Per-logo size balancing – equalise perceived text size */
+/* Wide / text-dominant logos → shrink */
+.logo-track img[src*="lotem"]       { height: 26px; max-height: 26px; }
+.logo-track img[src*="TASC"]        { height: 38px; max-height: 38px; }
+.logo-track img[src*="amdocs"]      { height: 32px; max-height: 32px; }
+.logo-track img[src*="maccabident"] { height: 32px; max-height: 32px; }
+/* Medium-wide logos → slight trim */
+.logo-track img[src*="algosec"]     { height: 36px; max-height: 36px; }
+.logo-track img[src*="rashi"]       { height: 40px; max-height: 40px; }
+/* Square / circular logos → enlarge */
+.logo-track img[src*="taxes"]       { height: 50px; max-height: 50px; }
+.logo-track img[src*="ruppin"]      { height: 50px; max-height: 50px; }
+.logo-track img[src*="bennygoren"]  { height: 46px; max-height: 46px; }
+.logo-track img[src*="mekar"]       { height: 46px; max-height: 46px; }
+.logo-track img[src*="avoda"]       { height: 44px; max-height: 44px; }
+.logo-track img[src*="mizrahi"]     { height: 44px; max-height: 44px; }
+.logo-track img[src*="7is"]         { height: 38px; max-height: 38px; }
 @keyframes scroll-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* ---------- 9. Stats ---------- */
 .stats { background: var(--bg-soft); }
 .stats-grid {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; text-align: center;
+  max-width: 960px; margin: 0 auto;
 }
 .stat-num {
   font-family: var(--font-heading); font-weight: 800;
@@ -315,6 +340,10 @@ main { padding-top: var(--header-h); }
 .service-card .more { margin-top: auto; padding-top: 14px; color: var(--color-primary); font-weight: 700; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 6px; }
 .service-card .more::after { content: "→"; transition: transform var(--transition); }
 .service-card:hover .more::after { transform: translateX(4px); }
+/* Non-link service cards */
+div.service-card { cursor: default; }
+div.service-card:hover { transform: none; box-shadow: none; border-color: var(--ink-100); }
+div.service-card:hover::before { transform: scaleX(0); }
 
 /* ---------- 11. Differentiators ---------- */
 .diff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
@@ -333,10 +362,10 @@ main { padding-top: var(--header-h); }
 .team-photo { aspect-ratio: 4/3; overflow: hidden; background: var(--bg-soft); }
 .team-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
 .team-card:hover .team-photo img { transform: scale(1.04); }
-.team-body { padding: var(--sp-5) var(--sp-6) var(--sp-6); }
+.team-body { padding: var(--sp-5) var(--sp-6) var(--sp-6); display: flex; flex-direction: column; flex: 1; }
 .team-role { font-size: var(--fz-xs); letter-spacing: 0.16em; text-transform: uppercase; color: var(--cyan-600); font-weight: 700; margin-bottom: 6px; }
 .team-name { color: var(--indigo-900); margin-bottom: 12px; }
-.team-bio { font-size: 0.97rem; color: var(--color-text-light); margin-bottom: 16px; }
+.team-bio { font-size: 0.97rem; color: var(--color-text-light); margin-bottom: 16px; flex: 1; }
 .team-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 0.9rem; }
 .team-links a { color: var(--color-text-light); }
 .team-links a:hover { color: var(--color-primary); }
@@ -623,28 +652,34 @@ html[dir="rtl"] .insights-section-head { align-items: flex-start; }
 .page-header .page-header-sub--large { font-family: var(--font-heading); font-size: 1.55rem; font-weight: 700; color: var(--color-cta); margin-bottom: 12px; letter-spacing: 0.01em; }
 
 .home-hero {
-  min-height: 192px;
+  min-height: 72vh;
 }
 .home-hero .container {
-  padding-top: 34px;
-  padding-bottom: 26px;
+  padding-top: 60px;
+  padding-bottom: 50px;
+  max-width: 1300px;
 }
 .home-hero h1 {
-  margin-bottom: 18px;
-}
-.home-hero .page-header-sub {
-  max-width: none;
-  font-size: clamp(1.02rem, 1.65vw, 1.34rem);
-  font-weight: 700;
-  color: var(--color-cta);
-  line-height: 1.35;
-  margin-bottom: 26px;
-  letter-spacing: -0.005em;
+  font-size: clamp(3rem, 8vw, 7rem);
+  margin-bottom: 24px;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
   white-space: nowrap;
 }
+.home-hero .page-header-sub {
+  max-width: 700px;
+  margin-left: auto; margin-right: auto;
+  font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.5;
+  margin-bottom: 32px;
+  letter-spacing: -0.005em;
+  white-space: normal;
+}
 .home-hero .hero-stats-stacked {
-  margin-top: 16px;
-  padding: 12px 26px;
+  margin-top: 20px;
+  padding: 14px 28px;
 }
 
 /* --- Stacked Hero Stats --- */
