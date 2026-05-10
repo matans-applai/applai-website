@@ -652,12 +652,12 @@ html[dir="rtl"] .insights-section-head { align-items: flex-start; }
 .page-header .page-header-sub--large { font-family: var(--font-heading); font-size: 1.55rem; font-weight: 700; color: var(--color-cta); margin-bottom: 12px; letter-spacing: 0.01em; }
 
 .home-hero {
-  min-height: 55vh;
+  min-height: 35vh;
   margin-top: 0;
 }
 .home-hero .container {
-  padding-top: 60px;
-  padding-bottom: 50px;
+  padding-top: 35px;
+  padding-bottom: 28px;
   max-width: 1300px;
 }
 .home-hero h1 {
