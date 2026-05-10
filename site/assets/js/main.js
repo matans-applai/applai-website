@@ -189,7 +189,7 @@
       var originalText = btn ? btn.textContent : '';
       if (btn) { btn.disabled = true; btn.textContent = btn.dataset.sending || 'Sending…'; }
       var data = Object.fromEntries(new FormData(form).entries());
-      data.source = window.location.pathname;
+      data.source = 'main-website';
       data.lang = document.documentElement.lang || 'en';
       fetch('https://hook.eu1.make.com/rm7gevet2hesc69mp5f4qxmq3bsp1rjx', {
         method: 'POST',
@@ -198,19 +198,21 @@
       })
         .then(function (r) {
           if (!r.ok) throw new Error('Network response was not ok');
-          form.reset();
-          if (status) {
-            status.textContent = form.dataset.successMsg || 'Thanks - we\'ll be in touch within one business day.';
-            status.className = 'form-status success';
-          }
+          var isHe = (document.documentElement.lang || '').indexOf('he') !== -1;
+          form.outerHTML =
+            '<div class="form-success">' +
+              '<div class="form-success-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>' +
+              '<h3>' + (isHe ? 'הפרטים התקבלו בהצלחה!' : 'Thank you for reaching out!') + '</h3>' +
+              '<p>' + (isHe
+                ? 'נחזור אליכם תוך יום עסקים אחד עם מידע נוסף ולתיאום שיחה קצרה.'
+                : 'We\'ll get back to you within one business day to schedule a short intro call.') + '</p>' +
+            '</div>';
         })
         .catch(function () {
           if (status) {
             status.textContent = form.dataset.errorMsg || 'Something went wrong. Please email info@applai-consulting.com.';
             status.className = 'form-status error';
           }
-        })
-        .finally(function () {
           if (btn) { btn.disabled = false; btn.textContent = originalText; }
         });
     });

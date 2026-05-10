@@ -273,6 +273,8 @@
         btn.disabled = true;
 
         var data = new FormData(form);
+        data.append('source', 'workshop-agents');
+        data.append('lang', 'he');
 
         fetch('https://hook.eu1.make.com/rm7gevet2hesc69mp5f4qxmq3bsp1rjx', {
           method: 'POST', body: data, headers: { 'Accept': 'application/json' }
