@@ -2,6 +2,8 @@
   "trailingSlash": true,
   "cleanUrls": false,
   "redirects": [
+    { "source": "/site/he/services/agents-skills.html", "destination": "/services/agents-skills.html", "permanent": true },
+    { "source": "/he/services/agents-skills.html", "destination": "/services/agents-skills.html", "permanent": true },
     { "source": "/site/en/index.html", "destination": "/", "permanent": true },
     { "source": "/site/he/index.html", "destination": "/he/", "permanent": true },
     { "source": "/site/index.html", "destination": "/", "permanent": true },
