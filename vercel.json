@@ -1,0 +1,39 @@
+{
+  "trailingSlash": true,
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/site/en/index.html", "destination": "/", "permanent": true },
+    { "source": "/site/he/index.html", "destination": "/he/", "permanent": true },
+    { "source": "/site/index.html", "destination": "/", "permanent": true },
+    { "source": "/site/en", "destination": "/", "permanent": true },
+    { "source": "/site/he", "destination": "/he/", "permanent": true },
+    { "source": "/site/en/:path*", "destination": "/:path*", "permanent": true },
+    { "source": "/site/he/:path*", "destination": "/he/:path*", "permanent": true },
+    { "source": "/site/:path*", "destination": "/:path*", "permanent": true },
+    { "source": "/en/index.html", "destination": "/", "permanent": true },
+    { "source": "/en", "destination": "/", "permanent": true },
+    { "source": "/en/:path*", "destination": "/:path*", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/he/index.html", "destination": "/he/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/", "destination": "/site/en/index.html" },
+    { "source": "/he/", "destination": "/site/he/index.html" },
+    { "source": "/about.html", "destination": "/site/en/about.html" },
+    { "source": "/contact.html", "destination": "/site/en/contact.html" },
+    { "source": "/services/", "destination": "/site/en/services/index.html" },
+    { "source": "/services/:path*", "destination": "/site/en/services/:path*" },
+    { "source": "/insights/:path*", "destination": "/site/en/insights/:path*" },
+    { "source": "/he/about.html", "destination": "/site/he/about.html" },
+    { "source": "/he/contact.html", "destination": "/site/he/contact.html" },
+    { "source": "/he/services/", "destination": "/site/he/services/index.html" },
+    { "source": "/he/services/:path*", "destination": "/site/he/services/:path*" },
+    { "source": "/he/insights/:path*", "destination": "/site/he/insights/:path*" },
+    { "source": "/assets/:path*", "destination": "/site/assets/:path*" },
+    { "source": "/images/:path*", "destination": "/site/images/:path*" },
+    { "source": "/robots.txt", "destination": "/site/robots.txt" },
+    { "source": "/sitemap.xml", "destination": "/site/sitemap.xml" },
+    { "source": "/bg.avif", "destination": "/site/bg.avif" },
+    { "source": "/404.html", "destination": "/site/404.html" }
+  ]
+}
